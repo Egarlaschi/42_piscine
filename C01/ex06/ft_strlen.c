@@ -6,7 +6,7 @@
 /*   By: egarlasc <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/16 16:35:20 by egarlasc          #+#    #+#             */
-/*   Updated: 2026/03/16 17:31:41 by egarlasc         ###   ########.fr       */
+/*   Updated: 2026/05/18 14:25:20 by egarlasc         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@ int	ft_strlen(char *str)
 /*
 int	main()
 {
-	printf("%d\n", ft_strlen("telomettodentro"));
+	printf("%d\n", ft_strlen("cacca"));
 	return 0;
 }
 */
